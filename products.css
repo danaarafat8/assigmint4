@@ -1,0 +1,119 @@
+/* إعدادات عامة */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+  padding: 50px 5%;
+}
+
+.products-section h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+}
+
+/* TODO 1: حاوية البطاقات باستخدام Flexbox */
+.products-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+/* TODO 2: تنسيق البطاقة الواحدة */
+.product-card {
+  position: relative; /* مرجع لتموضع شارة التخفيض */
+  background-color: #1e293b;
+  border-radius: 14px;
+  width: 310px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* TODO 6: ارتفاع البطاقة للأعلى عند المرور بالفأرة */
+.product-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* TODO 3: تنسيق الصورة */
+.product-img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  display: block;
+}
+
+/* TODO 4: تنسيق المحتوى والنصوص */
+.product-info {
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.product-title {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.product-desc {
+  font-size: 0.95rem;
+  color: #94a3b8;
+  line-height: 1.6;
+  margin-bottom: 18px;
+  flex-grow: 1;
+}
+
+.product-price {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+  margin-bottom: 16px;
+}
+
+/* TODO 5: زر بخلفية متدرجة */
+.buy-btn {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease, transform 0.2s ease;
+}
+
+/* TODO 6: توهّج الزر عند المرور بالفأرة */
+.buy-btn:hover {
+  box-shadow: 0 0 18px rgba(139, 92, 246, 0.8);
+  transform: scale(1.02);
+}
+
+/* TODO 7: شارة التخفيض */
+.sale-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(135deg, #ef4444, #f97316);
+  color: #ffffff;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(239, 68, 68, 0.4);
+  z-index: 10;
+}
